@@ -1,0 +1,49 @@
+name: Release Companion Module
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build and Publish Release
+    runs-on: ubuntu-24.04
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Enable Corepack
+        run: corepack enable
+
+      - name: Install dependencies
+        env:
+          COREPACK_ENABLE_DOWNLOAD_PROMPT: 0
+        run: yarn install --immutable
+
+      - name: Run tests
+        run: npm test
+
+      - name: Build Companion module package
+        run: npm run package
+
+      - name: Publish GitHub Release
+        uses: softprops/action-gh-release@v3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          name: PDF Presenter Suite Companion Module ${{ github.ref_name }}
+          files: 'pdf-presenter-suite-*.tgz'
+          generate_release_notes: true
+          draft: false
+          prerelease: false
