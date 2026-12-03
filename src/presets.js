@@ -1,10 +1,9 @@
 const { combineRgb } = require('@companion-module/base')
 
 function getPresetDefinitions(self) {
-	return {
+	const definitions = {
 		next_slide: {
-			type: 'button',
-			category: 'Presentation Controls',
+			type: 'simple',
 			name: 'Next Slide',
 			style: {
 				text: 'NEXT\\nSLIDE',
@@ -26,8 +25,7 @@ function getPresetDefinitions(self) {
 			feedbacks: [],
 		},
 		prev_slide: {
-			type: 'button',
-			category: 'Presentation Controls',
+			type: 'simple',
 			name: 'Previous Slide',
 			style: {
 				text: 'PREV\\nSLIDE',
@@ -49,8 +47,7 @@ function getPresetDefinitions(self) {
 			feedbacks: [],
 		},
 		slide_display: {
-			type: 'button',
-			category: 'Presentation Controls',
+			type: 'simple',
 			name: 'Slide Counter Display',
 			style: {
 				text: 'SLIDE\\n$(sharun-pdfpresenter:slide_text)',
@@ -67,8 +64,7 @@ function getPresetDefinitions(self) {
 			feedbacks: [],
 		},
 		blackout_screen: {
-			type: 'button',
-			category: 'Stage Curtains',
+			type: 'simple',
 			name: 'Toggle Blackout Screen',
 			style: {
 				text: 'BLACK\\nSCREEN',
@@ -99,8 +95,7 @@ function getPresetDefinitions(self) {
 			],
 		},
 		whiteout_screen: {
-			type: 'button',
-			category: 'Stage Curtains',
+			type: 'simple',
 			name: 'Toggle Whiteout Screen',
 			style: {
 				text: 'WHITE\\nSCREEN',
@@ -131,8 +126,7 @@ function getPresetDefinitions(self) {
 			],
 		},
 		first_slide: {
-			type: 'button',
-			category: 'Presentation Controls',
+			type: 'simple',
 			name: 'First Slide',
 			style: {
 				text: '⏮ FIRST',
@@ -154,8 +148,7 @@ function getPresetDefinitions(self) {
 			feedbacks: [],
 		},
 		last_slide: {
-			type: 'button',
-			category: 'Presentation Controls',
+			type: 'simple',
 			name: 'Last Slide',
 			style: {
 				text: '⏭ LAST',
@@ -177,8 +170,7 @@ function getPresetDefinitions(self) {
 			feedbacks: [],
 		},
 		timer_start_btn: {
-			type: 'button',
-			category: 'Timers',
+			type: 'simple',
 			name: 'Start / Resume Timer',
 			style: {
 				text: '▶ START\\nTIMER',
@@ -200,8 +192,7 @@ function getPresetDefinitions(self) {
 			feedbacks: [],
 		},
 		timer_pause_btn: {
-			type: 'button',
-			category: 'Timers',
+			type: 'simple',
 			name: 'Pause Timer',
 			style: {
 				text: '⏸ PAUSE\\nTIMER',
@@ -223,10 +214,32 @@ function getPresetDefinitions(self) {
 			feedbacks: [],
 		},
 	}
+
+	return {
+		sections: [
+			{
+				id: 'presentation-controls',
+				name: 'Presentation Controls',
+				definitions: ['next_slide', 'prev_slide', 'slide_display', 'first_slide', 'last_slide'],
+			},
+			{
+				id: 'stage-curtains',
+				name: 'Stage Curtains',
+				definitions: ['blackout_screen', 'whiteout_screen'],
+			},
+			{
+				id: 'timers',
+				name: 'Timers',
+				definitions: ['timer_start_btn', 'timer_pause_btn'],
+			},
+		],
+		definitions,
+	}
 }
 
 module.exports = function (self) {
-	self.setPresetDefinitions(getPresetDefinitions(self))
+	const presets = getPresetDefinitions(self)
+	self.setPresetDefinitions(presets.sections, presets.definitions)
 }
 
 module.exports.getPresetDefinitions = getPresetDefinitions

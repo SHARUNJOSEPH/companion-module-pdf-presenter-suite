@@ -61,12 +61,15 @@ test('Companion Module - Variable Definitions', () => {
 test('Companion Module - Preset Definitions', () => {
 	const mockSelf = {}
 	const presets = getPresetDefinitions(mockSelf)
-	assert(presets.next_slide, 'Preset next_slide must be defined')
-	assert(presets.prev_slide, 'Preset prev_slide must be defined')
-	assert(presets.slide_display, 'Preset slide_display must be defined')
-	assert(presets.blackout_screen, 'Preset blackout_screen must be defined')
-	assert(presets.whiteout_screen, 'Preset whiteout_screen must be defined')
-	assert(presets.timer_start_btn, 'Preset timer_start_btn must be defined')
+	assert(Array.isArray(presets.sections), 'Preset sections must be an array')
+	assert(presets.sections.length > 0, 'At least one preset section must be defined')
+	assert(presets.definitions, 'Preset definitions must be an object')
+	assert(presets.definitions.next_slide, 'Preset next_slide must be defined')
+	assert(presets.definitions.prev_slide, 'Preset prev_slide must be defined')
+	assert(presets.definitions.slide_display, 'Preset slide_display must be defined')
+	assert(presets.definitions.blackout_screen, 'Preset blackout_screen must be defined')
+	assert(presets.definitions.whiteout_screen, 'Preset whiteout_screen must be defined')
+	assert(presets.definitions.timer_start_btn, 'Preset timer_start_btn must be defined')
 })
 
 test('Companion Module - Manifest JSON Validation', () => {
