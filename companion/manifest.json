@@ -5,7 +5,7 @@
 	"name": "PDF Presenter Suite",
 	"shortname": "PDF Presenter",
 	"description": "Control dual-screen PDF presentations, jump to slides, toggle blackouts, and monitor timers in PDF Presenter Suite.",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"license": "MIT",
 	"repository": "git+https://github.com/bitfocus/companion-module-sharun-pdfpresenter.git",
 	"bugs": "https://github.com/bitfocus/companion-module-sharun-pdfpresenter/issues",

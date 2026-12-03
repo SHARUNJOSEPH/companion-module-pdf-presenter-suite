@@ -1,6 +1,6 @@
 {
 	"name": "companion-module-sharun-pdfpresenter",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Bitfocus Companion module for PDF Presenter Suite",
 	"main": "src/main.js",
 	"scripts": {
