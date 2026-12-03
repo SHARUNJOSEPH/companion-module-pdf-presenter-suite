@@ -1,6 +1,6 @@
 {
-	"name": "companion-module-sharun-pdfpresenter",
-	"version": "1.0.2",
+	"name": "companion-module-pdf-presenter-suite",
+	"version": "1.0.3",
 	"description": "Bitfocus Companion module for PDF Presenter Suite",
 	"main": "src/main.js",
 	"scripts": {
@@ -12,12 +12,12 @@
 	"license": "MIT",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/bitfocus/companion-module-sharun-pdfpresenter.git"
+		"url": "git+https://github.com/bitfocus/companion-module-pdf-presenter-suite.git"
 	},
 	"bugs": {
-		"url": "https://github.com/bitfocus/companion-module-sharun-pdfpresenter/issues"
+		"url": "https://github.com/bitfocus/companion-module-pdf-presenter-suite/issues"
 	},
-	"homepage": "https://github.com/bitfocus/companion-module-sharun-pdfpresenter#readme",
+	"homepage": "https://github.com/bitfocus/companion-module-pdf-presenter-suite#readme",
 	"engines": {
 		"node": "^22.20",
 		"yarn": "^4"

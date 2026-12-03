@@ -1,14 +1,14 @@
 {
 	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
 	"type": "connection",
-	"id": "sharun-pdfpresenter",
+	"id": "pdf-presenter-suite",
 	"name": "PDF Presenter Suite",
 	"shortname": "PDF Presenter",
 	"description": "Control dual-screen PDF presentations, jump to slides, toggle blackouts, and monitor timers in PDF Presenter Suite.",
-	"version": "1.0.2",
+	"version": "1.0.3",
 	"license": "MIT",
-	"repository": "git+https://github.com/bitfocus/companion-module-sharun-pdfpresenter.git",
-	"bugs": "https://github.com/bitfocus/companion-module-sharun-pdfpresenter/issues",
+	"repository": "git+https://github.com/bitfocus/companion-module-pdf-presenter-suite.git",
+	"bugs": "https://github.com/bitfocus/companion-module-pdf-presenter-suite/issues",
 	"maintainers": [
 		{
 			"name": "Joseph Sharun",
@@ -21,7 +21,9 @@
 		"apiVersion": "0.0.0",
 		"entrypoint": "../src/main.js"
 	},
-	"legacyIds": [],
+	"legacyIds": [
+		"sharun-pdfpresenter"
+	],
 	"manufacturer": "Joseph Sharun",
 	"products": [
 		"PDF Presenter Suite"

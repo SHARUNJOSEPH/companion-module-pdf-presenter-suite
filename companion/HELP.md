@@ -47,12 +47,12 @@ Control dual-screen PDF presentations running in **PDF Presenter Suite** with Bi
 
 ## 📊 Live Variables
 
-- `$(sharun-pdfpresenter:current_page)`: Active slide number (e.g. `4`).
-- `$(sharun-pdfpresenter:total_pages)`: Total number of slides in deck (e.g. `24`).
-- `$(sharun-pdfpresenter:slide_text)`: Formatted slide progress text (e.g. `4 / 24`).
-- `$(sharun-pdfpresenter:blackout)`: Blackout curtain state (`true` / `false`).
-- `$(sharun-pdfpresenter:whiteout)`: Whiteout curtain state (`true` / `false`).
-- `$(sharun-pdfpresenter:status)`: Connection health (`Connected` / `Disconnected`).
+- `$(pdf-presenter-suite:current_page)`: Active slide number (e.g. `4`).
+- `$(pdf-presenter-suite:total_pages)`: Total number of slides in deck (e.g. `24`).
+- `$(pdf-presenter-suite:slide_text)`: Formatted slide progress text (e.g. `4 / 24`).
+- `$(pdf-presenter-suite:blackout)`: Blackout curtain state (`true` / `false`).
+- `$(pdf-presenter-suite:whiteout)`: Whiteout curtain state (`true` / `false`).
+- `$(pdf-presenter-suite:status)`: Connection health (`Connected` / `Disconnected`).
 
 ---
 
@@ -63,6 +63,6 @@ The module provides pre-configured button layouts with live variable text that c
 - **Previous Slide (Blue Action Button)**
 - **Blackout Curtain (Red Feedback Toggle)**
 - **Whiteout Curtain (White Feedback Toggle)**
-- **Live Slide Counter (`Slide $(sharun-pdfpresenter:slide_text)`)**
+- **Live Slide Counter (`Slide $(pdf-presenter-suite:slide_text)`)**
 - **First Slide / Last Slide**
 - **Timer Start / Pause Controls**

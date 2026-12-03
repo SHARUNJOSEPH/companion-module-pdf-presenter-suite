@@ -3,8 +3,8 @@
 Official Bitfocus Companion connection module to control **PDF Presenter Suite** from Elgato Stream Deck and hardware broadcast controllers.
 
 <p>
-  <a href="https://github.com/SHARUNJOSEPH/companion-module-sharun-pdfpresenter/releases/download/v1.0.2/sharun-pdfpresenter-1.0.2.tgz">
-    <img src="https://img.shields.io/badge/Download-Latest%20Module%20(v1.0.2%20.tgz)-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Companion Module (.tgz)" />
+  <a href="https://github.com/SHARUNJOSEPH/companion-module-sharun-pdfpresenter/releases/download/v1.0.3/pdf-presenter-suite-1.0.3.tgz">
+    <img src="https://img.shields.io/badge/Download-Latest%20Module%20(v1.0.3%20.tgz)-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Companion Module (.tgz)" />
   </a>
   <a href="https://github.com/SHARUNJOSEPH/companion-module-sharun-pdfpresenter/releases/latest">
     <img src="https://img.shields.io/github/v/release/SHARUNJOSEPH/companion-module-sharun-pdfpresenter?style=for-the-badge&color=0078D4&label=Latest%20Release" alt="Latest Release" />
@@ -18,10 +18,10 @@ Official Bitfocus Companion connection module to control **PDF Presenter Suite**
 ### Option 1: Download Prebuilt Module Package (`.tgz`)
 
 1. Download the latest packaged module from GitHub Releases:
-   - [**Download `sharun-pdfpresenter-1.0.2.tgz` (v1.0.2)**](https://github.com/SHARUNJOSEPH/companion-module-sharun-pdfpresenter/releases/download/v1.0.2/sharun-pdfpresenter-1.0.2.tgz)
+   - [**Download `pdf-presenter-suite-1.0.3.tgz` (v1.0.3)**](https://github.com/SHARUNJOSEPH/companion-module-sharun-pdfpresenter/releases/download/v1.0.3/pdf-presenter-suite-1.0.3.tgz)
    - [**Browse All Releases**](https://github.com/SHARUNJOSEPH/companion-module-sharun-pdfpresenter/releases)
 2. Open **Bitfocus Companion** in your browser.
-3. Go to **Modules** → **Import module package** and select the downloaded `sharun-pdfpresenter-1.0.2.tgz` file.
+3. Go to **Modules** → **Import module package** and select the downloaded `pdf-presenter-suite-1.0.3.tgz` file.
 
 ### Option 2: Build from Git Source
 
@@ -32,7 +32,7 @@ yarn install
 npm run package
 ```
 
-This generates `sharun-pdfpresenter-<version>.tgz` in the repository root, which you can import directly into Bitfocus Companion.
+This generates `pdf-presenter-suite-<version>.tgz` in the repository root, which you can import directly into Bitfocus Companion.
 
 ---
 
@@ -42,7 +42,7 @@ This generates `sharun-pdfpresenter-<version>.tgz` in the repository root, which
 - ⬛ **Stage Curtains**: Instant toggle for Blackout (`blackout`) and Whiteout (`whiteout`) screens with dynamic color feedbacks.
 - ⏱️ **Presentation Timers**: Start, resume, pause, and reset the presenter countdown stopwatch.
 - 📢 **Audience Banners & Stage Alerts**: Trigger lower-third ticker banners and dispatch live messages to Presenter Cockpit or Stage Confidence Monitor.
-- 📊 **Dynamic Variables**: Real-time slide counter (`$(sharun-pdfpresenter:slide_text)`), active slide number, total slides, and connection state.
+- 📊 **Dynamic Variables**: Real-time slide counter (`$(pdf-presenter-suite:slide_text)`), active slide number, total slides, and connection state.
 - 🎨 **Pre-Styled Presets**: Drag-and-drop ready buttons with high-contrast color coding and active feedbacks.
 
 ---

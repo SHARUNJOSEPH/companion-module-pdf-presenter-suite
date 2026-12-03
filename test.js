@@ -74,7 +74,9 @@ test('Companion Module - Preset Definitions', () => {
 
 test('Companion Module - Manifest JSON Validation', () => {
 	const manifest = require('./companion/manifest.json')
-	assert.equal(manifest.id, 'sharun-pdfpresenter')
+	assert.equal(manifest.id, 'pdf-presenter-suite')
+	assert(Array.isArray(manifest.legacyIds))
+	assert(manifest.legacyIds.includes('sharun-pdfpresenter'))
 	assert.equal(manifest.runtime.type, 'node22')
 	assert.equal(manifest.runtime.api, 'nodejs-ipc')
 	assert.equal(manifest.runtime.entrypoint, '../src/main.js')

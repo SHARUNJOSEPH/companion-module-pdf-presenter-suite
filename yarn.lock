@@ -297,9 +297,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"companion-module-sharun-pdfpresenter@workspace:.":
+"companion-module-pdf-presenter-suite@workspace:.":
   version: 0.0.0-use.local
-  resolution: "companion-module-sharun-pdfpresenter@workspace:."
+  resolution: "companion-module-pdf-presenter-suite@workspace:."
   dependencies:
     "@companion-module/base": "npm:~2.0.4"
     "@companion-module/tools": "npm:^3.1.0"

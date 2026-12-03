@@ -50,7 +50,7 @@ function getPresetDefinitions(self) {
 			type: 'simple',
 			name: 'Slide Counter Display',
 			style: {
-				text: 'SLIDE\\n$(sharun-pdfpresenter:slide_text)',
+				text: 'SLIDE\\n$(pdf-presenter-suite:slide_text)',
 				size: '14',
 				color: combineRgb(56, 189, 248),
 				bgcolor: combineRgb(15, 23, 42),
