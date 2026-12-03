@@ -5,6 +5,7 @@ const UpdateFeedbacks = require('./feedbacks')
 const UpdateVariableDefinitions = require('./variables')
 const UpdatePresets = require('./presets')
 const { getConfigFields } = require('./config')
+const { normalizePresentationState } = require('./state')
 
 class ModuleInstance extends InstanceBase {
 	constructor(internal) {
@@ -92,7 +93,7 @@ class ModuleInstance extends InstanceBase {
 
 	async pollStatus() {
 		const host = this.config.host || '127.0.0.1'
-		const port = this.config.port || 3000
+		const port = this.config.port || 3003
 		const url = `http://${host}:${port}/api/status`
 
 		try {
@@ -103,7 +104,7 @@ class ModuleInstance extends InstanceBase {
 			})
 
 			if (response.ok) {
-				const data = await response.json()
+				const data = normalizePresentationState(await response.json())
 				this.updateStatus(InstanceStatus.Ok)
 
 				const changed =
@@ -112,13 +113,7 @@ class ModuleInstance extends InstanceBase {
 					this.presentationState.blackout !== data.blackout ||
 					this.presentationState.whiteout !== data.whiteout
 
-				this.presentationState = {
-					currentPage: data.currentPage || 1,
-					totalPages: data.totalPages || 1,
-					blackout: Boolean(data.blackout),
-					whiteout: Boolean(data.whiteout),
-					status: 'Connected',
-				}
+				this.presentationState = data
 
 				this.updateVariableValues()
 
@@ -143,7 +138,7 @@ class ModuleInstance extends InstanceBase {
 
 	async sendCommand(endpoint, body = null, method = 'POST') {
 		const host = this.config.host || '127.0.0.1'
-		const port = this.config.port || 3000
+		const port = this.config.port || 3003
 		const url = `http://${host}:${port}${endpoint}`
 
 		try {

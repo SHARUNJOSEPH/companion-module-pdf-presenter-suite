@@ -28,7 +28,7 @@ Official Bitfocus Companion connection module to control **PDF Presenter Suite**
 2. Enter the **Target Host / IP Address**:
    - `127.0.0.1` (if Companion and PDF Presenter Suite are on the same machine).
    - Your presentation laptop's local IP address (e.g. `192.168.1.100`) if running over Wi-Fi/Ethernet.
-3. Set **API Port** (default: `3000`).
+3. Set **API Port** (default: `3003`).
 4. Companion will display an **OK** status as soon as communication is established.
 
 ---

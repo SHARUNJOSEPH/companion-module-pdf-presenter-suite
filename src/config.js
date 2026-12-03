@@ -16,7 +16,7 @@ module.exports = {
 				width: 4,
 				min: 1024,
 				max: 65535,
-				default: 3000,
+				default: 3003,
 				required: true,
 			},
 			{

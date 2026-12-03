@@ -8,13 +8,13 @@ Control dual-screen PDF presentations running in **PDF Presenter Suite** with Bi
 
 1. Launch **PDF Presenter Suite** on your presentation computer.
 2. In PDF Presenter Suite, open the **API Settings** (Gear icon in Launcher or Cockpit).
-3. Ensure the Remote Control REST API server is enabled (default port: `3000`).
+3. Ensure the Remote Control REST API server is enabled (default port: `3003`).
 4. In **Bitfocus Companion**:
    - Add a new connection for **PDF Presenter Suite**.
    - Enter the **Target IP / Host**:
      - Use `127.0.0.1` if Companion is running on the same computer as PDF Presenter Suite.
      - Enter your laptop's local LAN IP (e.g. `192.168.1.50`) if Companion is running on another machine.
-   - Set the **API Port** (default: `3000`).
+   - Set the **API Port** (default: `3003`).
    - Click **Save**. Companion will show an `OK` status once connected.
 
 ---
