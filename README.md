@@ -3,11 +3,11 @@
 Official Bitfocus Companion connection module to control **PDF Presenter Suite** from Elgato Stream Deck and hardware broadcast controllers.
 
 <p>
-  <a href="https://github.com/SHARUNJOSEPH/companion-module-sharun-pdfpresenter/releases/download/v1.0.4/pdf-presenter-suite-1.0.4.tgz">
+  <a href="https://github.com/SHARUNJOSEPH/companion-module-pdf-presenter-suite/releases/download/v1.0.4/pdf-presenter-suite-1.0.4.tgz">
     <img src="https://img.shields.io/badge/Download-Latest%20Module%20(v1.0.4%20.tgz)-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest Companion Module (.tgz)" />
   </a>
-  <a href="https://github.com/SHARUNJOSEPH/companion-module-sharun-pdfpresenter/releases/latest">
-    <img src="https://img.shields.io/github/v/release/SHARUNJOSEPH/companion-module-sharun-pdfpresenter?style=for-the-badge&color=0078D4&label=Latest%20Release" alt="Latest Release" />
+  <a href="https://github.com/SHARUNJOSEPH/companion-module-pdf-presenter-suite/releases/latest">
+    <img src="https://img.shields.io/github/v/release/SHARUNJOSEPH/companion-module-pdf-presenter-suite?style=for-the-badge&color=0078D4&label=Latest%20Release" alt="Latest Release" />
   </a>
 </p>
 
@@ -18,16 +18,16 @@ Official Bitfocus Companion connection module to control **PDF Presenter Suite**
 ### Option 1: Download Prebuilt Module Package (`.tgz`)
 
 1. Download the latest packaged module from GitHub Releases:
-   - [**Download `pdf-presenter-suite-1.0.4.tgz` (v1.0.4)**](https://github.com/SHARUNJOSEPH/companion-module-sharun-pdfpresenter/releases/download/v1.0.4/pdf-presenter-suite-1.0.4.tgz)
-   - [**Browse All Releases**](https://github.com/SHARUNJOSEPH/companion-module-sharun-pdfpresenter/releases)
+   - [**Download `pdf-presenter-suite-1.0.4.tgz` (v1.0.4)**](https://github.com/SHARUNJOSEPH/companion-module-pdf-presenter-suite/releases/download/v1.0.4/pdf-presenter-suite-1.0.4.tgz)
+   - [**Browse All Releases**](https://github.com/SHARUNJOSEPH/companion-module-pdf-presenter-suite/releases)
 2. Open **Bitfocus Companion** in your browser.
 3. Go to **Modules** → **Import module package** and select the downloaded `pdf-presenter-suite-1.0.4.tgz` file.
 
 ### Option 2: Build from Git Source
 
 ```bash
-git clone https://github.com/SHARUNJOSEPH/companion-module-sharun-pdfpresenter.git
-cd companion-module-sharun-pdfpresenter
+git clone https://github.com/SHARUNJOSEPH/companion-module-pdf-presenter-suite.git
+cd companion-module-pdf-presenter-suite
 yarn install
 npm run package
 ```
