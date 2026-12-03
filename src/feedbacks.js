@@ -38,7 +38,7 @@ function getFeedbackDefinitions(self) {
 					min: 1,
 					max: 1000,
 					default: 1,
-					required: true,
+					requiredExpression: 'true',
 				},
 			],
 			callback: (feedback) => {

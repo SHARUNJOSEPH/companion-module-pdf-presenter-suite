@@ -43,7 +43,7 @@ function getActionDefinitions(self) {
 					min: 1,
 					max: 1000,
 					default: 1,
-					required: true,
+					requiredExpression: 'true',
 				},
 			],
 			callback: async (action) => {
@@ -99,7 +99,7 @@ function getActionDefinitions(self) {
 					type: 'textinput',
 					id: 'message',
 					label: 'Banner Message',
-					required: true,
+					requiredExpression: 'true',
 				},
 				{
 					type: 'number',
@@ -133,7 +133,7 @@ function getActionDefinitions(self) {
 					type: 'textinput',
 					id: 'message',
 					label: 'Alert Message',
-					required: true,
+					requiredExpression: 'true',
 				},
 				{
 					type: 'dropdown',

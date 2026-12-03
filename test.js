@@ -48,8 +48,8 @@ test('Companion Module - Feedback Definitions', () => {
 
 test('Companion Module - Variable Definitions', () => {
 	const variables = getVariableDefinitions()
-	assert(Array.isArray(variables), 'Variables must be an array')
-	const ids = variables.map(v => v.variableId)
+	assert(!Array.isArray(variables), 'Variables must be an object')
+	const ids = Object.keys(variables)
 	assert(ids.includes('current_page'), 'Must include current_page variable')
 	assert(ids.includes('total_pages'), 'Must include total_pages variable')
 	assert(ids.includes('slide_text'), 'Must include slide_text variable')
